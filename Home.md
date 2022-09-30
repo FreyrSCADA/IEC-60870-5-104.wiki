@@ -526,3 +526,17 @@ gcc - Any IDE supports C & C++ Programming, support all your cross tool chain
 # [Download Evaluation Kit - IEC 104 Protocol Development Bundle](http://www.freyrscada.com/iec-60870-5-104.php#Download-IEC60870-5-104-Development-Bundle)
 
 In the Development Bundle, We included IEC 60870-5 part 104 Protocol Server  Client Simulator, Windows and Linux SDK, C# projects, Doxygen documentation and Raspberry Pi, BeagleBone Demo library.
+
+
+
+
+[FreyrSCADA-IEC-60870-5-104-Client-Interoperability.pdf](https://github.com/FreyrSCADA/IEC-60870-5-104/files/9681473/FreyrSCADA-IEC-60870-5-104-Client-Interoperability.pdf)
+
+[FreyrSCADA-IEC-60870-5-104-Client-Simulator-User-Manual.pdf](https://github.com/FreyrSCADA/IEC-60870-5-104/files/9681476/FreyrSCADA-IEC-60870-5-104-Client-Simulator-User-Manual.pdf)
+
+[FreyrSCADA-IEC-60870-5-104-Server-Interoperability.pdf](https://github.com/FreyrSCADA/IEC-60870-5-104/files/9681478/FreyrSCADA-IEC-60870-5-104-Server-Interoperability.pdf)
+
+[FreyrSCADA-IEC-60870-5-104-Server-Simulator-User-Manual.pdf](https://github.com/FreyrSCADA/IEC-60870-5-104/files/9681479/FreyrSCADA-IEC-60870-5-104-Server-Simulator-User-Manual.pdf)
+
+[ReadMe-IEC104-Development-Bundle.pdf](https://github.com/FreyrSCADA/IEC-60870-5-104/files/9681481/ReadMe-IEC104-Development-Bundle.pdf)
+

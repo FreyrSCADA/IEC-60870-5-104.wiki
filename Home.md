@@ -530,13 +530,13 @@ In the Development Bundle, We included IEC 60870-5 part 104 Protocol Server  Cli
 
 
 
-[FreyrSCADA-IEC-60870-5-104-Client-Interoperability.pdf](https://github.com/FreyrSCADA/IEC-60870-5-104/files/9681473/FreyrSCADA-IEC-60870-5-104-Client-Interoperability.pdf)
+[IEC-60870-5 104 Protocol Client Master Interoperability Document](https://github.com/FreyrSCADA/IEC-60870-5-104/files/9681473/FreyrSCADA-IEC-60870-5-104-Client-Interoperability.pdf)
 
-[FreyrSCADA-IEC-60870-5-104-Client-Simulator-User-Manual.pdf](https://github.com/FreyrSCADA/IEC-60870-5-104/files/9681476/FreyrSCADA-IEC-60870-5-104-Client-Simulator-User-Manual.pdf)
+[IEC-60870-5-104 Protocol Master Client Simulator User Manual](https://github.com/FreyrSCADA/IEC-60870-5-104/files/9681476/FreyrSCADA-IEC-60870-5-104-Client-Simulator-User-Manual.pdf)
 
-[FreyrSCADA-IEC-60870-5-104-Server-Interoperability.pdf](https://github.com/FreyrSCADA/IEC-60870-5-104/files/9681478/FreyrSCADA-IEC-60870-5-104-Server-Interoperability.pdf)
+[IEC-60870-5 104 Protocol Server Slave IED RTU Interoperability Document](https://github.com/FreyrSCADA/IEC-60870-5-104/files/9681478/FreyrSCADA-IEC-60870-5-104-Server-Interoperability.pdf)
 
-[FreyrSCADA-IEC-60870-5-104-Server-Simulator-User-Manual.pdf](https://github.com/FreyrSCADA/IEC-60870-5-104/files/9681479/FreyrSCADA-IEC-60870-5-104-Server-Simulator-User-Manual.pdf)
+[IEC-60870-5-104 Protocol IED RTU Server Simulator User Manual](https://github.com/FreyrSCADA/IEC-60870-5-104/files/9681479/FreyrSCADA-IEC-60870-5-104-Server-Simulator-User-Manual.pdf)
 
-[ReadMe-IEC104-Development-Bundle.pdf](https://github.com/FreyrSCADA/IEC-60870-5-104/files/9681481/ReadMe-IEC104-Development-Bundle.pdf)
+[Download Free IEC 104 Protocol](https://github.com/FreyrSCADA/IEC-60870-5-104/files/9681481/ReadMe-IEC104-Development-Bundle.pdf)
 
